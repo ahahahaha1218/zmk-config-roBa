@@ -72,6 +72,14 @@ include:
 };
 
 / {
+    nemu_link {
+        compatible = "sekigon,nemu-link";
+        source-0-switch-positions = <1 2>;
+        source-1-switch-positions = <9 10>;
+    };
+};
+
+/ {
     combos {
         compatible = "zmk,combos";
 
