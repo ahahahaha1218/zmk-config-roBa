@@ -126,3 +126,17 @@
         reg = <0>;
     };
 };
+
+//nemu-link
+&code_partition {
+    reg = <0x00027000 0x000c4000>;
+};
+
+&flash0 {
+    partitions {
+        nemu_link_key_partition: partition@eb000 {
+            label = "nemu_link_key";
+            reg = <0x000eb000 0x00001000>;
+        };
+    };
+};
