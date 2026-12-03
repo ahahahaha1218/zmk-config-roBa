@@ -18,19 +18,24 @@
 #
 ---
 include:
-  - board: xiao_ble//nrf52840
+  - board: xiao_ble/nrf52840/zmk
     shield: roBa_R
     snippet: studio-rpc-usb-uart
     cmake-args: >-
       -DCONFIG_ZMK_NEMU_LINK_PERIPHERAL_ID=1
 
-  - board: xiao_ble//nrf52840
+  - board: xiao_ble/nrf52840/zmk
     shield: roBa_L
     cmake-args: >-
       -DCONFIG_ZMK_NEMU_LINK_PERIPHERAL_ID=0
 
-  - board: xiao_ble//nrf52840
+  - board: xiao_ble/nrf52840/zmk
     shield: settings_reset
+
+  - board: nemu-link-dongle
+    snippet: studio-rpc-usb-uart
+    artifact-name: nemu-link-dongle
+
 
   - board: nemu-link-dongle
     snippet: studio-rpc-usb-uart
