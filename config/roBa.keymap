@@ -5,6 +5,7 @@
 
 //各layerにあるbindingsに&nl_mode、&out OUT_USB、&out OUT_BLEを追加
 #include <behaviors/nemu_link.dtsi> 
+#include <dt-bindings/zmk/outputs.h>
 
 // OS設定を日本語キーボードのまま使用するための変換定義
 
