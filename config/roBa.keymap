@@ -3,23 +3,6 @@
 #include <dt-bindings/zmk/keys.h>
 #include <dt-bindings/zmk/pointing.h>
 
-//Add nemu-link
-include:
-  - board: <left-keyboard-board>
-    shield: <left-shield>
-    cmake-args: >-
-      -DCONFIG_ZMK_NEMU_LINK_PERIPHERAL_ID=0
-    artifact-name: keyboard-left-ble-nemu-link
-
-  - board: <right-keyboard-board>
-    shield: <right-shield>
-    cmake-args: >-
-      -DCONFIG_ZMK_NEMU_LINK_PERIPHERAL_ID=1
-    artifact-name: keyboard-right-ble-nemu-link
-
-  - board: nemu-link-dongle
-    artifact-name: nemu-link-dongle
-
 //各layerにあるbindingsに&nl_mode、&out OUT_USB、&out OUT_BLEを追加
 #include <behaviors/nemu_link.dtsi> 
 
