@@ -15,17 +15,6 @@
 };
 
 / {
-    split_inputs {
-        #address-cells = <1>;
-        #size-cells = <0>;
-
-        trackball_input_split: trackball_input_split@0 {
-            compatible = "zmk,input-split";
-            reg = <0>;
-            device = <&trackball>;
-        };
-    };
-
     trackball_listener {
         status = "okay";
         compatible = "zmk,input-listener";
@@ -68,8 +57,5 @@
         reg = <0>;
         spi-max-frequency = <2000000>;
         irq-gpios = <&gpio0 2 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>;
-        cpi = <400>;
-        invert-x;
-        invert-y;
     };
 };
