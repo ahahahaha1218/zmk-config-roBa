@@ -35,8 +35,3 @@ include:
   - board: nemu-link-dongle
     snippet: studio-rpc-usb-uart
     artifact-name: nemu-link-dongle
-
-
-  - board: nemu-link-dongle
-    snippet: studio-rpc-usb-uart
-    artifact-name: nemu-link-dongle
