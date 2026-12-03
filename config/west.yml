@@ -13,7 +13,7 @@ manifest:
       remote: kumamuk-git
       revision: main
 
-    - name: zmk　#Add nemu-link
+    - name: zmk
       url: https://github.com/sekigon-gonnoc/zmk
       revision: v0.4+nemu-link
       import: app/west.yml
